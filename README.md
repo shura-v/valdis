@@ -113,6 +113,8 @@ Email: security@valdis.app
 Valdis builds on great work from the local AI and Apple developer ecosystem:
 
 - **[AnyLanguageModel](https://github.com/huggingface/AnyLanguageModel)** — unified Swift interface for language models
+- **[MCP Swift SDK](https://github.com/modelcontextprotocol/swift-sdk)** — Model Context Protocol support in Swift
 - **[Argmax OSS](https://github.com/argmaxinc/argmax-oss-swift)** (**WhisperKit** & **TTSKit**) — on-device speech-to-text and text-to-speech
+- **[The Composable Architecture](https://github.com/pointfreeco/swift-composable-architecture)** — state management and app architecture in Swift
 - **[Vapor](https://github.com/vapor/vapor)** — WebSocket server backend on macOS
 - **[textual](https://github.com/gonzalezreal/textual)** — Markdown rendering
