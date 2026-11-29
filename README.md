@@ -117,4 +117,4 @@ Valdis builds on great work from the local AI and Apple developer ecosystem:
 - **[Argmax OSS](https://github.com/argmaxinc/argmax-oss-swift)** (**WhisperKit** & **TTSKit**) — on-device speech-to-text and text-to-speech
 - **[The Composable Architecture](https://github.com/pointfreeco/swift-composable-architecture)** — state management and app architecture in Swift
 - **[Vapor](https://github.com/vapor/vapor)** — WebSocket server backend on macOS
-- **[textual](https://github.com/gonzalezreal/textual)** — Markdown rendering
+- **[MarkdownView](https://github.com/Lakr233/MarkdownView)** (by Lakr Aream) — native streaming Markdown rendering
