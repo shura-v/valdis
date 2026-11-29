@@ -21,8 +21,8 @@ The native Swift codebase is currently private. It may be opened later.
 ## What Valdis focuses on
 
 - Native Apple-platform experience built with Swift and SwiftUI
-- Local-first AI workflows with Ollama, LM Studio, and user-controlled runtimes
-- Voice conversations with on-device speech-to-text via WhisperKit
+- Local-first AI workflows with Apple Foundation Models and any user-controlled local or cloud HTTP LLM (OpenAI Chat Completions, OpenAI Responses, Anthropic Messages)
+- Voice conversations with on-device speech-to-text and text-to-speech via Argmax OSS (WhisperKit & TTSKit)
 - 3D avatar experience powered by RealityKit and Reality Composer Pro
 - Privacy-first design: no telemetry or data collection by default
 - macOS-hosted local AI with iPhone/iPad companion usage
@@ -112,8 +112,7 @@ Email: security@valdis.app
 
 Valdis builds on great work from the local AI and Apple developer ecosystem:
 
-- **[Ollama](https://github.com/ollama/ollama)** — local LLM runtime
-- **[LM Studio](https://lmstudio.ai/)** — local AI on your computer
-- **[WhisperKit](https://github.com/argmaxinc/WhisperKit)** by **Argmax** — on-device speech-to-text
+- **[AnyLanguageModel](https://github.com/huggingface/AnyLanguageModel)** — unified Swift interface for language models
+- **[Argmax OSS](https://github.com/argmaxinc/argmax-oss-swift)** (**WhisperKit** & **TTSKit**) — on-device speech-to-text and text-to-speech
 - **[Vapor](https://github.com/vapor/vapor)** — WebSocket server backend on macOS
 - **[textual](https://github.com/gonzalezreal/textual)** — Markdown rendering
